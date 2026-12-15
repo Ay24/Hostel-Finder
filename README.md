@@ -1,32 +1,28 @@
-# React + TypeScript + Vite
+# Hostel Finder
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, responsive hostel discovery and social travel platform built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS**. Designed to help solo travelers and students find hostels, see who else is staying, join social linkups, and book stays seamlessly.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Search & Discovery**: Interactive hero search, curated hostel cards (`HostelCard`), and detailed property modals (`HostelDetailModal`).
+- **Booking Flow**: Built-in reservation modal (`BookingModal`) and personal itinerary tracking (`MyTripsView`).
+- **Social Travel & Linkups**: See fellow travelers (`WhosGoingModal`), join local meetups (`SocialLinkupsView`), and communicate via `ChatHubView`.
+- **User Profile & Navigation**: Responsive `Navbar`, mobile `BottomNav`, `ProfileView`, and toast notifications (`ToastContainer`).
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend**: React, TypeScript, Vite, Tailwind CSS
+- **State Management**: React Context (`AppContext`)
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+To build for production:
+
+```bash
+npm run build
+```
